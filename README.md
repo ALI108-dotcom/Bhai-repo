@@ -1,2 +1,4 @@
 # Bhai-repo
-This is my first Repository. &lt;dr> Author  Ali Bhai
+This is my first Repository.
+<dr>
+Author  Ali Bhai
